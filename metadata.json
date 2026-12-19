@@ -1,0 +1,8 @@
+{
+  "name": "Remix Himmat",
+  "description": "A crowdfunding platform for university student projects and startups in Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
